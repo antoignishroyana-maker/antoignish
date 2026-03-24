@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Sheik | Creative Portfolio</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+  color: white;
+}
+
+/* Hero Section */
+.hero {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 3.5em;
+  margin: 0;
+}
+
+.hero p {
+  max-width: 600px;
+  margin: 20px;
+  font-size: 1.2em;
+  opacity: 0.8;
+}
+
+/* Button */
+.btn {
+  padding: 12px 25px;
+  background: #00f5d4;
+  color: black;
+  border: none;
+  border-radius: 25px;
+  font-size: 1em;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn:hover {
+  background: #00c9a7;
+  transform: scale(1.05);
+}
+
+/* Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: auto;
+}
+
+/* Glass Card */
+.card {
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  padding: 20px;
+  margin: 20px 0;
+  box-shadow: 0 8px 32px rgba(0,0,0,0.3);
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.03);
+}
+
+/* Section Titles */
+h2 {
+  border-left: 5px solid #00f5d4;
+  padding-left: 10px;
+}
+
+/* Footer */
+footer {
+  text-align: center;
+  padding: 20px;
+  opacity: 0.7;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- HOME / HERO -->
+
+<section class="hero">
+  <h1>Hi, I'm Sheik 👋</h1>
+  <p>
+    A passionate Computer Science and Business Systems student who loves building creative and practical solutions using technology. 
+    I am currently learning programming and web development to become a skilled software developer.
+  </p>
+  <button class="btn" onclick="scrollToSection()">View My Work</button>
+</section>
+
+<!-- CONTENT -->
+
+<div class="container" id="content">
+
+  <div class="card">
+    <h2>About Me</h2>
+    <p>
+      I am a 2nd-year student at Francis Xavier Engineering College. 
+      I am interested in combining business knowledge with technical skills to solve real-world problems.
+    </p>
+  </div>
+
+  <div class="card">
+    <h2>Skills</h2>
+    <p>💻 C, Python (Basic)</p>
+    <p>🌐 HTML, CSS</p>
+    <p>📊 MS Excel, PowerPoint</p>
+  </div>
+
+  <div class="card">
+    <h2>Projects</h2>
+    <p><strong>Student Management System</strong><br>
+    Built a simple system to manage student data.</p>
+
+```
+<p><strong>Portfolio Website</strong><br>
+Designed a personal website using HTML & CSS.</p>
+```
+
+  </div>
+
+  <div class="card">
+    <h2>Education</h2>
+    <p>B.Tech – Computer Science and Business Systems</p>
+    <p>Francis Xavier Engineering College (2024–Present)</p>
+  </div>
+
+  <div class="card">
+    <h2>Contact</h2>
+    <p>Email: your@email.com</p>
+    <p>Phone: +91-XXXXXXXXXX</p>
+  </div>
+
+</div>
+
+<footer>
+  <p>✨ Designed by Sheik | 2026</p>
+</footer>
+
+<script>
+function scrollToSection() {
+  document.getElementById("content").scrollIntoView({ behavior: "smooth" });
+}
+</script>
+
+</body>
+</html>
